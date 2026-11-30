@@ -1,7 +1,13 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "schedule": "Every other day (even-numbered dates), 4:53 AM Pacific",
  "articles": [
+  {
+   "date": "2026-11-30",
+   "title": "Car AC Blowing Hot Air? Common Causes and What It Can Cost",
+   "keyword": "car ac blowing hot air",
+   "url": "https://pinoymobilemechanic.com/blog/car-ac-blowing-hot-air/"
+  },
   {
    "date": "2026-11-28",
    "title": "Pre-Purchase Car Inspection in San Diego: Why It Matters",
@@ -63,8 +69,8 @@
    "url": "https://pinoymobilemechanic.com/blog/car-wont-start-clicking-noise/"
   }
  ],
- "queue_left": 53,
- "next_topic": "car ac blowing hot air",
+ "queue_left": 52,
+ "next_topic": "grinding noise when braking",
  "reviews_on_site": 0,
  "review_widget": true,
  "google_review_link": true
