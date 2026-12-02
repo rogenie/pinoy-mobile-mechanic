@@ -1,7 +1,13 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "schedule": "Every other day (even-numbered dates), 4:53 AM Pacific",
  "articles": [
+  {
+   "date": "2026-12-02",
+   "title": "Grinding Noise When Braking? What It Means and Why to Stop",
+   "keyword": "grinding noise when braking",
+   "url": "https://pinoymobilemechanic.com/blog/grinding-noise-when-braking/"
+  },
   {
    "date": "2026-11-30",
    "title": "Car AC Blowing Hot Air? Common Causes and What It Can Cost",
@@ -69,8 +75,8 @@
    "url": "https://pinoymobilemechanic.com/blog/car-wont-start-clicking-noise/"
   }
  ],
- "queue_left": 52,
- "next_topic": "grinding noise when braking",
+ "queue_left": 51,
+ "next_topic": "battery light on while driving",
  "reviews_on_site": 0,
  "review_widget": true,
  "google_review_link": true
