@@ -18,7 +18,7 @@ Order: high-intent problems and costs first (people ready to book), then local a
 - [x] pre-purchase-inspection-san-diego | pre purchase car inspection san diego | What a PPI covers, private sale tips, red flags
 - [x] car-ac-blowing-hot-air | car ac blowing hot air | Refrigerant leak, compressor clutch, blend door, cabin filter
 - [x] grinding-noise-when-braking | grinding noise when braking | Metal-to-metal, rotor damage, stop driving?
-- [ ] battery-light-on-while-driving | battery light on while driving | Alternator/belt, how far you can drive
+- [x] battery-light-on-while-driving | battery light on while driving | Alternator/belt, how far you can drive
 - [ ] car-shakes-when-braking | car shakes when braking | Warped/uneven rotors, caliper sticking
 - [ ] starter-replacement-cost | starter replacement cost | Symptoms, cost ranges, why some cars take longer
 - [ ] hybrid-system-warning-light | prius check hybrid system warning | Common causes, inverter coolant, 12V battery on hybrids

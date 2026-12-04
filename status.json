@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "schedule": "Every other day (even-numbered dates), 4:53 AM Pacific",
  "articles": [
+  {
+   "date": "2026-12-04",
+   "title": "Battery Light On While Driving? What It Means and How Far",
+   "keyword": "battery light on while driving",
+   "url": "https://pinoymobilemechanic.com/blog/battery-light-on-while-driving/"
+  },
   {
    "date": "2026-12-02",
    "title": "Grinding Noise When Braking? What It Means and Why to Stop",
@@ -75,8 +81,8 @@
    "url": "https://pinoymobilemechanic.com/blog/car-wont-start-clicking-noise/"
   }
  ],
- "queue_left": 51,
- "next_topic": "battery light on while driving",
+ "queue_left": 50,
+ "next_topic": "car shakes when braking",
  "reviews_on_site": 0,
  "review_widget": true,
  "google_review_link": true
